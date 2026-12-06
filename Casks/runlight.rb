@@ -1,6 +1,6 @@
 cask "runlight" do
-  version "0.1.1"
-  sha256 "50345120f90169e4471052746a4d99dff1e5bdae4f7b5c18a54f236298c129b9"
+  version "0.1.2"
+  sha256 "b1d6ea52a35b0967bfa59285008e7b5a6d5e76292fbf7d77f251bebc552dfc5f"
 
   url "https://github.com/runlightsh/runlight-mac/releases/download/v#{version}/Runlight-#{version}.dmg",
       verified: "github.com/runlightsh/runlight-mac/"
